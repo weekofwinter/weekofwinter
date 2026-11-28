@@ -72,7 +72,7 @@ const data = {
         "Turistskatter",
         "Liftkort 6 dagar",
       ],
-      buttonSubtitle: "Bokningen öppnar hösten 2026",
+      buttonSubtitle: "", //Bokningen öppnar hösten 2026
     },
     {
       title: "Buss",
@@ -86,7 +86,7 @@ const data = {
         "Turistskatter",
         "Liftkort 6 dagar",
       ],
-      buttonSubtitle: "Bokningen öppnar hösten 2026",
+      buttonSubtitle: "", //Bokningen öppnar hösten 2026
     },
     {
       title: "Basic",
@@ -98,7 +98,7 @@ const data = {
         "Turistskatter",
         "Liftkort 6 dagar",
       ],
-      buttonSubtitle: "Bokningen öppnar 25 september 2026",
+      buttonSubtitle: "", //Bokningen öppnar hösten 2026
     },
   ],
 
@@ -309,7 +309,7 @@ export default function HomePage() {
               <Trip
                 title="Stay tuned inför resan 2027!"
                 date="Vecka 3"
-                ticket="Bokningen öppnar 25/9 kl 12.30"
+                ticket="Bokningen stängd"
                 place="Val D'isere"
                 //placeLink="https://maps.app.goo.gl/s6FFxx84DYuMnrsx7"
                 description={
@@ -488,8 +488,8 @@ const ParallaxEffect = () => {
         />
         {
         <BookButton
-          title="Boka nu"
-          subtitle={`Bokningen öppnar ${data.trip.bookingOpens}`}
+          title="Skivenues Hemsida"
+          subtitle={`Bokningen Stängd`}
           href={data.prices[0].href}
           size={1.1}
           subTitleStyle={{ textShadow: `0 0 5px rgba(0, 0, 0, 0.7)` }}
