@@ -18,8 +18,12 @@ const links = [
     href:"/#om"
   },
   {
-    name:"Årets resa",
+    name:"Vinterns resa",
     href:"/#arets-resa"
+  },
+  {
+    name:"Vårens resa",
+    href:"/#andra-resa"
   },
   {
     name:"Anmäl",

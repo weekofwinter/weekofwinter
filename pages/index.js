@@ -56,10 +56,15 @@ const data = {
       src: tripImage,
       alt: "Images of Val-d'Isère",
     },
-    stats: [
+    stats1: [
       { value: 20, valueAfter: "+", desc: "Barer och klubbar" },
       { value: 300, desc: "Kilometer pist" },
       { value: 3456, desc: "Meter över havet" },
+    ],
+    stats2: [
+      { value: 8, valueAfter: "+", desc: "Barer och klubbar" },
+      { value: 100, desc: "Kilometer pist" },
+      { value: 1274, desc: "Meter över havet" },
     ],
     departureDate: new Date(2027, 0, 15, 16, 0, 0), // OBS: 0-indexed
   },
@@ -326,7 +331,7 @@ export default function HomePage() {
               />
 
               <div className={s.infoBoxContainer}>
-                {data.trip.stats.map((stat, i) => (
+                {data.trip.stats1.map((stat, i) => (
                   <InfoBox key={i} {...stat} />
                 ))}
               </div>
@@ -350,7 +355,7 @@ export default function HomePage() {
               />
 
               <div className={s.infoBoxContainer}>
-                {data.trip.stats.map((stat, i) => (
+                {data.trip.stats2.map((stat, i) => (
                   <InfoBox key={i} {...stat} />
                 ))}
               </div>
@@ -496,6 +501,7 @@ const ParallaxEffect = () => {
       >
         <h1 className={s.welcomeHeading}>Week of Winter</h1>
         <h2 className={s.welcomeSubSubHeading}>Val D'isere 2027</h2>
+        {/*
         <TypeAnimation
           sequence={[
             "En skidförening för Uppsalas studenter",
@@ -514,6 +520,7 @@ const ParallaxEffect = () => {
           repeat={Infinity}
           className={`${s.welcomeSubheading} h3`}
         />
+        */}
         {
         <BookButton
           title="Skivenues Hemsida"
