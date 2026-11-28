@@ -12,7 +12,7 @@ import PropTypes from 'prop-types';
 
 export default function BookButton(
   {
-    title="Boka snart!",
+    title="Bokning stängd",
     subtitle="",
     href,
     size=1,

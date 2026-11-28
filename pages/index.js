@@ -364,7 +364,7 @@ export default function HomePage() {
             {/* ANMÄLAN / PRISER */}
             <section id="anmal" className={s.section}>
               <header className={`${s.header} ${s.priceCardHeader}`}>
-                <h2>Hur vill du följa med?</h2>
+                <h2>Val d'isere bokning</h2>
               </header>
               <div className={s.priceCardContainer}>
                 {data.prices.map((p, i) => (
@@ -499,8 +499,8 @@ const ParallaxEffect = () => {
           transform: offset.to((o) => `translate3d(0px, ${o * 1.2}px, 0px)`),
         }}
       >
-        <h1 className={s.welcomeHeading}>Week of Winter</h1>
-        <h2 className={s.welcomeSubSubHeading}>Val D'isere 2027</h2>
+        <h1 className={s.welcomeHeading}>Week of Winter: Val D'isere 2027</h1>
+        {/*<h2 className={s.welcomeSubSubHeading}>Val D'isere 2027</h2>*/}
         {/*
         <TypeAnimation
           sequence={[
@@ -531,6 +531,8 @@ const ParallaxEffect = () => {
           containerStyle={{marginTop: "1.5rem"}}
         />
         }
+        <h2 className={s.welcomeSubSubHeading}>Årets nyhet! Week of winter åker till Åre April 2027</h2>
+
       </animated.div>
 
       <div className={s.coverMountain}>
