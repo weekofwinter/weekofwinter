@@ -24,9 +24,13 @@ import CalenderCancel from "../icons/calenderCancel.svg";
 import Ski from "../icons/ski.svg";
 import LinkBox from "../components/LinkBox";
 import tripImage from "../public/image/trip.webp";
+import tripImage2 from "../public/image/Are.png";
+
 import DivideContainer from "../components/DivideContainer";
 import AnimatedContainer from "../components/AnimatedContainer";
 import TripDescription from "../components/TripDescription.mdx";
+import TripDescription2 from "../components/TripDescription2.mdx";
+
 import RootLayout from "../components/RootLayout";
 import Socialmedia from "../components/Socialmedia";
 import LesArcs from "../public/image/lesarcs.jpg";
@@ -304,7 +308,7 @@ export default function HomePage() {
               </DivideContainer>
             </section>
 
-            {/* ÅRETS RESA */}
+            {/* VINTER RESAN */}
             <section id="arets-resa" className={s.section}>
               <Trip
                 title="Stay tuned inför resan 2027!"
@@ -319,6 +323,30 @@ export default function HomePage() {
                 }
                 imageSrc={tripImage}
                 imageAlt="Images of Val-d'Isère"
+              />
+
+              <div className={s.infoBoxContainer}>
+                {data.trip.stats.map((stat, i) => (
+                  <InfoBox key={i} {...stat} />
+                ))}
+              </div>
+            </section>
+            
+            {/* VÅR RESAN */}
+            <section id="andra-resa" className={s.section}>
+              <Trip
+                title="Stay tuned inför vårens resa 2027!"
+                date="8-11 April 2027"
+                ticket="Bokningen äppnar snart!"
+                place="Åre"
+                //placeLink="https://maps.app.goo.gl/s6FFxx84DYuMnrsx7"
+                description={
+                  <>
+                    <TripDescription2 />
+                  </>
+                }
+                imageSrc={tripImage2}
+                imageAlt="Images of Are"
               />
 
               <div className={s.infoBoxContainer}>
@@ -489,7 +517,7 @@ const ParallaxEffect = () => {
         {
         <BookButton
           title="Skivenues Hemsida"
-          subtitle={`Bokningen Stängd`}
+          subtitle={``} //Bokningen Stängd
           href={data.prices[0].href}
           size={1.1}
           subTitleStyle={{ textShadow: `0 0 5px rgba(0, 0, 0, 0.7)` }}
