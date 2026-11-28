@@ -37,7 +37,7 @@
     z-index: 1;
 }
 
-{/*
+/*
 .welcomeHeading {
     font-size: clamp(3em, 1.5vw + 3em, 4.5em);
     font-weight: 900;
@@ -59,7 +59,7 @@
     font-family: var(--font-heading);
 }
 
-*/}
+*/
 /* Liten gul "pill"-badge högst upp */
 .newsBadge {
     background-color: #ffcc00; /* Matchar din "Skivenues Hemsida"-knapp */
