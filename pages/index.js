@@ -499,7 +499,10 @@ const ParallaxEffect = () => {
           transform: offset.to((o) => `translate3d(0px, ${o * 1.2}px, 0px)`),
         }}
       >
-        <h1 className={s.welcomeHeading}>Week of Winter: Val D'isere 2027</h1>
+        <h1 className={s.welcomeSubSubHeading}>Årets nyhet!</h1>
+        <h1 className={s.welcomeSubSubHeading}>Week of winter åker till Åre April 2027</h1>
+
+        <h2 className={s.welcomeHeading}>Week of Winter: Val D'isere 2027</h2>
         {/*<h2 className={s.welcomeSubSubHeading}>Val D'isere 2027</h2>*/}
         {/*
         <TypeAnimation
@@ -531,7 +534,6 @@ const ParallaxEffect = () => {
           containerStyle={{marginTop: "1.5rem"}}
         />
         }
-        <h2 className={s.welcomeSubSubHeading}>Årets nyhet! Week of winter åker till Åre April 2027</h2>
 
       </animated.div>
 
